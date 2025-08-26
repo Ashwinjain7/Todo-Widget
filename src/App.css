@@ -1,0 +1,68 @@
+/* @import "tailwindcss"; */
+
+/* In src/App.css */
+
+/* This is the main container for our widget */
+/* Add this to the top of your main CSS file */
+body {
+  margin: 0;
+  overflow: hidden; /* This is an extra rule to be 100% sure */
+}
+.widget-container {
+  background-color: rgba(20, 20, 20, 0.8);
+  color: white;
+  border-radius: 8px;
+  height: 100vh; /* Make it take the full window height */
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- STYLING FOR THE DRAGGABLE TITLE BAR --- */
+.title-bar {
+  height: 40px; /* Give it a defined height so it's easy to grab */
+  background-color: #333;
+  color: white;
+  display: flex;
+  justify-content: space-between; /* Pushes the title and button apart */
+  align-items: center;
+  padding: 0 10px;
+  border-radius: 8px 8px 0 0; /* Rounded top corners */
+  user-select: none; /* Prevents text selection while dragging */
+  cursor: move; /* Changes the mouse cursor to indicate it can be moved */
+  position: relative; /* Needed for positioning the close button */
+}
+
+.title-bar h3 {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* This is the content area below the title bar */
+.todo-list-content {
+  padding-top: 10px;
+  padding-left:10px;
+  flex-grow: 1; 
+  /* Makes this area fill the remaining space */
+}
+
+/* --- STYLING FOR THE CLOSE BUTTON --- */
+.close-button {
+  /* No position:absolute needed now because we use flexbox */
+  background: #ff5f56;
+  border: 1px solid #e0443e;
+  color: #9a0000;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 9px;
+  font-weight: bold;
+}
+
+.close-button:hover {
+  background: #e0443e;
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/schemas/capability.json",
+  "identifier": "main",
+  "description": "Main capability set",
+  "permissions": [
+    "core:default",
+    "window:default",
+    "wallpaper:default"
+  ]
+}
